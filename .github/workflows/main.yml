@@ -25,5 +25,5 @@ jobs:
 
       - name: Show deployment status
         run: |
-          echo "Website deployed successfully!"
+          echo "Website deployed successfuttttlly!"
           ls -l /var/www/hello-world/
