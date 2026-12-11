@@ -13,12 +13,15 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Create deployment directory
+        run: |
+          sudo mkdir -p /var/www/hello-world
+
       - name: Deploy website
         run: |
-          
-          cp index.html /var/www/hello-world/index.html
-          chmod 755 /var/www/hello-world
-          chmod 644 /var/www/hello-world/index.html
+          sudo cp index.html /var/www/hello-world/index.html
+          sudo chmod 755 /var/www/hello-world
+          sudo chmod 644 /var/www/hello-world/index.html
 
       - name: Show deployment status
         run: |
